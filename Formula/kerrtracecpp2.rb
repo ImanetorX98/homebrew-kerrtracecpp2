@@ -1,8 +1,8 @@
 class Kerrtracecpp2 < Formula
   desc "Relativistic ray tracer for Kerr black holes, white holes and wormholes"
   homepage "https://github.com/ImanetorX98/KerrTraceCpp2"
-  url "https://github.com/ImanetorX98/KerrTraceCpp2/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "339df7f8ba70f328336aa01396097a859b4b6a84efe06c72fb305e9f0b92e657"
+  url "https://github.com/ImanetorX98/KerrTraceCpp2/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "d9a55b743f20b2a9efbd4564853568fad58902154360112a99baa07ba56a482a"
   license "MIT"
   head "https://github.com/ImanetorX98/KerrTraceCpp2.git", branch: "main"
 
